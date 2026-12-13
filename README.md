@@ -23,6 +23,7 @@ The goal of this project is to build an end-to-end e-commerce sales and profitab
 - *Interactive Dashboard ([ecommerce Power bi Dashboard.pbix](https://github.com/dipali31-prog/E-Commerce-Sales-Profit-Data-Analytics/blob/main/ecommerce%20dashboard%20power%20bi.png)):* Built a Power BI report with DAX measures, visuals, and filters, and exported a preview image.
 
 ## Dashboard Preview
-- View Dashboard Image: <img width="1327" height="741" alt="ecommerce dashboard power bi" src="https://github.com/user-attachments/assets/02441d25-2935-4297-aac7-968ac7db84aa" />
+- View Dashboard Image: <img width="1325" height="745" alt="ecommerce dashboard power bi" src="https://github.com/user-attachments/assets/38c338db-bae2-4135-9751-0033f27a0115" />
+
 
 - 
