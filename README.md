@@ -31,4 +31,4 @@ The goal of this project is to build an end-to-end e-commerce sales and profitab
 - **Monthly Sales Trend:** Sales peaked in **January** and gradually declined through **June**.
 - **Payment Mode & Order Status:** Sales were well-balanced across payment methods—led by **NetBanking** (21.78%), **Card** (21.5%), **Wallet** (20.07%), **UPI** (18.4%), and **COD** (18.25%). By order status, **Returned** orders accounted for 31.37% (1.04M) of sales value, followed by **Delivered** (24.5%; 0.81M), **Cancelled** (23.02%; 0.76M), and **Pending** (21.1%; 0.7M).
 - **City Coverage & Automated Refresh:** Tracked performance across major Indian cities (Bengaluru, Delhi, Jaipur, Lucknow, Mumbai, Pune), with an automated Python-to-MySQL pipeline allowing Power BI to refresh seamlessly when new data is added.
-- *Automated Refresh:* Re-running the Python pipeline updates MySQL and allows Power BI to refresh new entries smoothly.
+- **Automated Refresh:** Re-running the Python pipeline updates MySQL and allows Power BI to refresh new entries smoothly.
