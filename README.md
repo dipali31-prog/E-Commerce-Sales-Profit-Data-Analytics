@@ -25,5 +25,10 @@ The goal of this project is to build an end-to-end e-commerce sales and profitab
 ## Dashboard Preview
 - View Dashboard Image: <img width="1325" height="745" alt="ecommerce dashboard power bi" src="https://github.com/user-attachments/assets/38c338db-bae2-4135-9751-0033f27a0115" />
 
-
-- 
+## Project Insights
+- **Revenue & Profit:** Total Sales reached **3.07M** with a Total Profit of **613.76K** across **293** orders and an Average Order Value (AOV) of **10.47K**.
+- **Top Categories & Products:** **Electronics** led category sales (1.28M), followed by **Fashion** (0.83M), **Furniture** (0.64M), and **Home** (0.57M). At the product level, **Mouse** (647.11K), **Chair** (647.13K), and **Laptop** (629.14K) generated the highest sales.
+- **Monthly Sales Trend:** Sales peaked in **January** and gradually declined through **June**.
+- **Payment Mode & Order Status:** Sales were well-balanced across payment methods—led by **NetBanking** (21.78%), **Card** (21.5%), **Wallet** (20.07%), **UPI** (18.4%), and **COD** (18.25%). By order status, **Returned** orders accounted for 31.37% (1.04M) of sales value, followed by **Delivered** (24.5%; 0.81M), **Cancelled** (23.02%; 0.76M), and **Pending** (21.1%; 0.7M).
+- **City Coverage & Automated Refresh:** Tracked performance across major Indian cities (Bengaluru, Delhi, Jaipur, Lucknow, Mumbai, Pune), with an automated Python-to-MySQL pipeline allowing Power BI to refresh seamlessly when new data is added.
+-
