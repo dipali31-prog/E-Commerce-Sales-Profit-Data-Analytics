@@ -20,4 +20,6 @@ The goal of this project is to build an end-to-end e-commerce sales and profitab
 - *Data Cleaning & Feature Engineering (https://github.com/dipali31-prog/E-Commerce-Sales-Profit-Data-Analytics/blob/main/data%20cleaning.ipynb):* Used Python (Pandas, NumPy) to remove duplicates, handle missing values, standardize dates and numeric fields, validate email formats, and engineer business columns (Total Sales, Net Amount, Profit).
 - *Export & Database Storage ([Clean_Ecommerce.csv & MySQ](https://github.com/dipali31-prog/E-Commerce-Sales-Profit-Data-Analytics/blob/main/Clean_Ecommerce.csv)L):* Saved the cleaned output as Clean_Ecommerce.csv and exported the DataFrame into a MySQL database table.
 - *SQL Analysis (https://github.com/dipali31-prog/E-Commerce-Sales-Profit-Data-Analytics/blob/main/ecommerce%20(sql)..sql):* Ran MySQL queries to validate business metrics, top-selling products, city-wise performance, and monthly trends.
-- *Interactive Dashboard (ecommerce Power bi Dashboard.pbix):* Built a Power BI report with DAX measures, visuals, and filters, and exported a preview image (ecommerce dashboard power bi.png).
+- *Interactive Dashboard ([ecommerce Power bi Dashboard.pbix](https://github.com/dipali31-prog/E-Commerce-Sales-Profit-Data-Analytics/blob/main/ecommerce%20dashboard%20power%20bi.png)):* Built a Power BI report with DAX measures, visuals, and filters, and exported a preview image.
+- <img width="1327" height="741" alt="ecommerce dashboard power bi" src="https://github.com/user-attachments/assets/2f65151d-ea9c-427e-b734-2fcba6a4f510" />
+
