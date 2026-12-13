@@ -16,7 +16,7 @@ The goal of this project is to build an end-to-end e-commerce sales and profitab
 - How can the dataset be automatically refreshed in MySQL and Power BI when new records are added?
 
 ## Process
-- *Raw Data & Audit (Ecommerce_Unclean_Project.xlsx):* Inspected the raw Excel dataset for missing/null (NA) values, duplicate records, formatting issues, and inconsistent data types.
+- *Raw Data & Audit (https://github.com/dipali31-prog/E-Commerce-Sales-Profit-Data-Analytics/blob/main/Ecommerce_Unclean_Project.xlsx):* Inspected the raw Excel dataset for missing/null (NA) values, duplicate records, formatting issues, and inconsistent data types.
 - *Data Cleaning & Feature Engineering (data cleaning.ipynb):* Used Python (Pandas, NumPy) to remove duplicates, handle missing values, standardize dates and numeric fields, validate email formats, and engineer business columns (Total Sales, Net Amount, Profit).
 - *Export & Database Storage (Clean_Ecommerce.csv & MySQL):* Saved the cleaned output as Clean_Ecommerce.csv and exported the DataFrame into a MySQL database table via SQLAlchemy.
 - *SQL Analysis (ecommerce (sql).sql):* Ran MySQL queries to validate business metrics, top-selling products, city-wise performance, and monthly trends.
